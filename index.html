@@ -13,6 +13,14 @@ body{font-family:'DM Sans',sans-serif;background:var(--navy);color:var(--white);
 
 /* NAV */
 nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px 48px;display:flex;align-items:center;justify-content:space-between;background:rgba(0,0,0,0.92);backdrop-filter:blur(16px);border-bottom:1px solid var(--border);}
+.brand-logo{display:inline-flex;align-items:center;gap:14px;text-decoration:none;color:#fff;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;}
+.bl-esnova{display:flex;flex-direction:column;align-items:center;}
+.bl-name{display:block;border-top:1.5px solid #fff;border-bottom:1.5px solid #fff;padding:2px 16px 3px;font-size:19px;font-weight:400;line-height:1.15;letter-spacing:0.2px;}
+.bl-sub{display:block;margin-top:4px;font-size:6.5px;letter-spacing:2.2px;color:rgba(255,255,255,0.85);white-space:nowrap;}
+.bl-div{width:1px;height:34px;background:rgba(255,255,255,0.35);}
+.bl-berth{display:flex;flex-direction:column;line-height:1;}
+.bl-bname{font-size:22px;font-weight:400;}
+.bl-by{margin-top:4px;font-size:9px;letter-spacing:1px;color:rgba(255,255,255,0.8);}
 .nav-logo{display:flex;align-items:center;gap:12px;}
 .nav-brand{font-size:15px;font-weight:500;color:var(--white);}
 .nav-brand span{color:rgba(255,255,255,0.35);font-size:11px;display:block;letter-spacing:3px;font-weight:400;}
@@ -40,7 +48,8 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px 48px;display:fl
 .hero-title--statement em{font-style:italic;color:#D6C4A0;}
 .hero-right-label{font-size:11px;letter-spacing:3px;color:#D6C4A0;text-transform:uppercase;margin-bottom:2px;}
 .hero-title sup{font-size:24px;vertical-align:super;}
-.hero-sub{font-size:20px;color:rgba(255,255,255,0.55);margin-bottom:16px;font-weight:300;line-height:1.6;}
+.hero-sub{font-size:18px;color:rgba(255,255,255,0.55);margin-bottom:16px;font-weight:300;line-height:1.6;}
+@media(min-width:900px){.hero-sub .one-line{white-space:nowrap;}}
 .hero-tagline{font-family:'DM Serif Display',serif;font-style:italic;font-size:18px;color:rgba(255,255,255,0.4);margin-bottom:48px;}
 .hero-btns{display:flex;gap:16px;flex-wrap:wrap;}
 .btn-primary{background:var(--white);color:#000;padding:16px 36px;border-radius:4px;font-size:15px;font-weight:500;text-decoration:none;transition:opacity 0.2s;}
@@ -213,7 +222,7 @@ footer{background:#000;padding:48px;display:flex;align-items:center;justify-cont
 <!-- NAV -->
 <nav>
   <div class="nav-logo">
-    <div class="nav-brand">EsNova, Inc.<span>BERTH™</span></div>
+    <a href="#" class="brand-logo" aria-label="EsNova Advisory Service | Berth by EsNova"><span class="bl-esnova"><span class="bl-name">EsNova</span><span class="bl-sub">ADVISORY SERVICE</span></span><span class="bl-div"></span><span class="bl-berth"><span class="bl-bname">Berth</span><span class="bl-by">by EsNova</span></span></a>
   </div>
   <ul class="nav-links">
     <li><a href="#services" data-ja="サービス" data-en="Services">Services</a></li>
@@ -237,7 +246,7 @@ footer{background:#000;padding:48px;display:flex;align-items:center;justify-cont
     <div>
       <p class="hero-eyebrow">EsNova, Inc. &nbsp;|&nbsp; Bellevue, Washington</p>
       <h1 class="hero-title hero-title--statement" data-ja="Capital meets<br><em>CFO strategy.</em>" data-en="Capital meets<br><em>CFO strategy.</em>">Capital meets<br><em>CFO strategy.</em></h1>
-      <p class="hero-sub" data-ja="海外発スタートアップの米国での成長を、フルサポートする戦略パートナー。<br>出資と CFO アドバイザリーで、すべてのステージに伴走します。" data-en="The strategic partner for international startups growing in the U.S.<br>Capital and CFO advisory — full support at every stage.">The strategic partner for international startups growing in the U.S.<br>Capital and CFO advisory — full support at every stage.</p>
+      <p class="hero-sub" data-ja="海外発スタートアップの米国での成長を、フルサポートする戦略パートナー。<br>出資と CFO アドバイザリーで、すべてのステージに伴走します。" data-en="<span class='one-line'>The strategic partner for international startups growing in the U.S.</span><br>Capital and CFO advisory — full support at every stage."><span class="one-line">The strategic partner for international startups growing in the U.S.</span><br>Capital and CFO advisory — full support at every stage.</p>
       <p class="hero-tagline" data-ja="Invest. Advise. Grow together." data-en="Invest. Advise. Grow together.">Invest. Advise. Grow together.</p>
       <div class="hero-btns">
         <a href="#contact" class="btn-primary" data-ja="無料相談を予約する" data-en="Book a Free Consultation">Book a Free Consultation</a>
@@ -537,7 +546,7 @@ footer{background:#000;padding:48px;display:flex;align-items:center;justify-cont
 
 <!-- FOOTER -->
 <footer>
-  <div class="footer-logo">EsNova, Inc.<span>BERTH™</span></div>
+  <div class="footer-logo-wrap"><a href="#" class="brand-logo" aria-label="EsNova Advisory Service | Berth by EsNova"><span class="bl-esnova"><span class="bl-name">EsNova</span><span class="bl-sub">ADVISORY SERVICE</span></span><span class="bl-div"></span><span class="bl-berth"><span class="bl-bname">Berth</span><span class="bl-by">by EsNova</span></span></a></div>
   <ul class="footer-links">
     <li><a href="#services" data-ja="サービス" data-en="Services">Services</a></li>
     <li><a href="#pricing" data-ja="料金" data-en="Pricing">Pricing</a></li>
